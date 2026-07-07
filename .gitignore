@@ -10,6 +10,8 @@ out/
 # Playwright verification scratch.
 test-results/
 playwright-report/
+# Temporary recordVideo output (renamed to proof/gravity.webm on success).
+proof/video/
 
 # Logs.
 *.log
